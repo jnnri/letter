@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffd9d1;
+    color: #333;
+    line-height: 1.6;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #f36469, #fad0c4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+.hero h2 {
+    margin-top: 10px;
+    font-size: 1.8rem;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.letter {
+    max-width: 800px;
+    margin: 80px auto;
+    padding: 40px;
+    background: rgb(255, 249, 232);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.letter h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.letter span {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.gallery {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.gallery h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.photos img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.photos img:hover {
+    transform: scale(1.05);
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #f36469;
+    color: white;
+}
